@@ -1,0 +1,2 @@
+# Aqlli
+Bolalar uchun
